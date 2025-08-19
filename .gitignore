@@ -1,0 +1,19 @@
+
+# === ARCHIVOS DE NETBEANS ===
+
+.env
+*.env
+
+/nbproject/private/
+/build/
+/dist/
+/nbbuild/
+/nbactions-*.xml
+
+# Maven
+/target/
+
+# IDEs
+/.idea/
+/.vscode/
+*.iml
